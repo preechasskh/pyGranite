@@ -1,0 +1,35 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# Force LF for shell scripts
+*.sh text eol=lf
+
+# Force CRLF for Windows batch files
+*.bat text eol=crlf
+
+# Force LF for Python files
+*.py text eol=lf
+
+# Force LF for JavaScript files
+*.js text eol=lf
+
+# Force LF for CSS files
+*.css text eol=lf
+
+# Force LF for HTML files
+*.html text eol=lf
+
+# Force LF for Markdown files
+*.md text eol=lf
+
+# Force LF for JSON files
+*.json text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
